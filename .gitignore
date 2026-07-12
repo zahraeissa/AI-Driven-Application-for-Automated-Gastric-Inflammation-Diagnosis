@@ -1,0 +1,15 @@
+# Environments
+.venv/
+env/
+venv/
+
+# Python caching
+__pycache__/
+*.pyc
+
+# Heavy binaries and local storage
+models/
+outputs/
+
+# Secrets
+.env
