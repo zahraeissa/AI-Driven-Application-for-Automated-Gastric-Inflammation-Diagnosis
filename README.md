@@ -87,5 +87,5 @@ Or double-click `run.bat`.
 - Inference pipeline matches the notebook: ROI crop (0.85) → 224×224 → CLAHE → Normalize → ResNet18
 - Final decision uses majority vote across analyzed frames
 - This tool supports clinical review but does not replace specialist diagnosis
-# AI-Driven-Application-for-Automated-Gastric-Inflammation-Diagnosis
+
 # AI-Driven-Application-for-Automated-Gastric-Inflammation-Diagnosis
